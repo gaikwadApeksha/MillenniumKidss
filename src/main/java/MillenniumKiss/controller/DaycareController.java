@@ -18,7 +18,7 @@ import MillenniumKiss.services.DaycareServices;
 
 @RestController
 @RequestMapping("/api/daycare")
-@CrossOrigin(origins = "http://localhost:5173")
+#@CrossOrigin(origins = "http://localhost:5173")
 public class DaycareController {
 	
 	   @Autowired
