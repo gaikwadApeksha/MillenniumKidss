@@ -17,7 +17,7 @@ import MillenniumKiss.services.PaymentServices;
 
 @RestController
 @RequestMapping("/payments")
-@CrossOrigin(origins = "http://localhost:5173")
+// @CrossOrigin(origins = "http://localhost:5173")
 public class PaymentController {
 	
 	 @Autowired
