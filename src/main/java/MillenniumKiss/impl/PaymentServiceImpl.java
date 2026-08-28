@@ -71,9 +71,7 @@ public class PaymentServiceImpl implements PaymentServices {
 	        	payment.setFine("");
 	        }
 
-	        if (payment.getUtrNo() == null) {
-	            payment.setUtrNo("");
-	        }
+	       
 
 	        if (payment.getChequeNo() == null) {
 	            payment.setChequeNo("");
