@@ -47,7 +47,8 @@ public class SecurityConfig {
 
         // React Vite frontend
         configuration.setAllowedOrigins(
-            Arrays.asList("http://localhost:5173")
+            Arrays.asList("http://localhost:5173",
+            		"https://fee-manegement-n9s4.vercel.app")
         );
 
         // HTTP methods
