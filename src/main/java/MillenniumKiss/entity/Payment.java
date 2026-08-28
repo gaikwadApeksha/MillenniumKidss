@@ -25,16 +25,28 @@ import jakarta.persistence.Table;
 
 		private String studentName;
 		
-//		private String parentName;
-//
-//	    public String getParentName() {
-//			return parentName;
-//		}
-//
-//
-//		public void setParentName(String parentName) {
-//			this.parentName = parentName;
-//		}
+		private String parentName;
+		
+		private String employeeId;
+
+	    public String getEmployeeId() {
+			return employeeId;
+		}
+
+
+		public void setEmployeeId(String employeeId) {
+			this.employeeId = employeeId;
+		}
+
+
+		public String getParentName() {
+			return parentName;
+		}
+
+
+		public void setParentName(String parentName) {
+			this.parentName = parentName;
+		}
 
 
 		private String branch;
@@ -62,8 +74,6 @@ import jakarta.persistence.Table;
 
 	    private String bankName;
 	    
-	    private String utrNo;
-	    
 	    private String remark;
 	    
 	    @Column(name = "payment_date")
@@ -86,16 +96,6 @@ import jakarta.persistence.Table;
 			public void setSession(String session) {
 				this.session = session;
 			}
-
-
-		public String getUtrNo() {
-			return utrNo;
-		}
-
-
-		public void setUtrNo(String utrNo) {
-			this.utrNo = utrNo;
-		}
 
 
 //		private String remarks;

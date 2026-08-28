@@ -71,6 +71,18 @@ public class DayCare {
 
 	    @Column(name = "parent_name")
 	    private String parentName;
+	    
+	    @Column(name="employee_id")
+	    private String employeeId;
+
+	    public String getEmployeeId() {
+			return employeeId;
+		}
+
+		public void setEmployeeId(String employeeId) {
+			this.employeeId = employeeId;
+		}
+
 
 	    @Column(name = "mobile_no")
 	    private String mobileNo;
