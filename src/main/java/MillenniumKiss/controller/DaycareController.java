@@ -15,6 +15,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 import MillenniumKiss.entity.DayCare;
 import MillenniumKiss.services.DaycareServices;
+import jakarta.validation.Valid;
 
 @RestController
 @RequestMapping("/api/daycare")
@@ -26,7 +27,7 @@ public class DaycareController {
 
 	    // Save Daycare Student
 	    @PostMapping("/save")
-	    public DayCare saveDaycareStudent(@RequestBody DayCare dayCare) {
+	    public DayCare saveDaycareStudent(@Valid @RequestBody DayCare dayCare) {
 	        return daycareServices.saveDaycare(dayCare);
 	    }
 

@@ -9,6 +9,7 @@ import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
+import jakarta.validation.constraints.Pattern;
 
 @Entity
 @Table(name="daycare")
@@ -85,8 +86,10 @@ public class DayCare {
 
 
 	    @Column(name = "mobile_no")
+	    @Pattern(regexp = "[0-9]{10}",message = "Mobile number must be 10 digits")
 	    private String mobileNo;
 
+	    @Pattern(regexp = "[0-9]{10}",message = "Mobile number must be 10 digits")
 	    @Column(name = "alternate_no")
 	    private String alternateNo;
 	    

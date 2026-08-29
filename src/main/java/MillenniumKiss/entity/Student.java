@@ -51,9 +51,9 @@ public class Student {
     private String parentName;
    
     @Pattern(regexp = "[0-9]{10}",message = "Mobile number must be 10 digits")
-    
     private String mobileNo;
     
+    @Pattern(regexp = "[0-9]{10}",message = "Mobile number must be 10 digits")
     private String alternateNum;
     
     private LocalDate admissionDate;

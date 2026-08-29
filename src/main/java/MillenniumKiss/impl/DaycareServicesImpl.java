@@ -23,10 +23,10 @@ public class DaycareServicesImpl implements DaycareServices{
 	        String newAdmissionNo;
 
 	        if (lastAdmissionNo == null) {
-	            newAdmissionNo = "DK0001";
+	            newAdmissionNo = "DC0001";
 	        } else {
 	            int number = Integer.parseInt(lastAdmissionNo.substring(2));
-	            newAdmissionNo = String.format("DK%04d", number + 1);
+	            newAdmissionNo = String.format("DC%04d", number + 1);
 	        }
 
 	        dayCare.setAdmissionNo(newAdmissionNo);
