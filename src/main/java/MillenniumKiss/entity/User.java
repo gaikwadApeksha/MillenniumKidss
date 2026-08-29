@@ -22,6 +22,9 @@ public class User {
 
 	    @Column(nullable = false)
 	    private String role;
+	    
+	    @Column
+	    private String name;
 
 	    public User() {}
 
@@ -37,7 +40,15 @@ public class User {
 	        return username;
 	    }
 
-	    public void setUsername(String username) {
+	    public String getName() {
+			return name;
+		}
+
+		public void setName(String name) {
+			this.name = name;
+		}
+
+		public void setUsername(String username) {
 	        this.username = username;
 	    }
 
